@@ -1,0 +1,6 @@
+{
+  "name": "The Tie Breaker",
+  "description": "An AI-powered decision-making companion that generates Pros vs Cons, SWOT analyses, and score-weighted multi-option matrices to help you make analytical, unbiased decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
